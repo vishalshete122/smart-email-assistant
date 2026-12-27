@@ -278,15 +278,37 @@ In Mock Mode, you can connect a simulated RFC 2606 `.example.com` mailbox from *
 
 ## Screenshots
 
-> Add sanitized screenshots (using Mock Mode or blurred test data—never real personal emails) to `docs/screenshots/` and link them below for your GitHub portfolio showcase.
+## Application Screenshots
 
-| View | Description | Preview |
-|---|---|---|
-| **Dashboard & Analytics** | Real-time KPI cards, 7-day outreach activity chart, quick actions, and Gmail connection status | `docs/screenshots/dashboard.png` *(add image)* |
-| **Smart Inbox & AI Triage** | Category filters (`IMPORTANT`, `NORMAL`, `LOW_PRIORITY`, `SUSPICIOUS`), AI summaries, and thread viewer | `docs/screenshots/smart-inbox.png` *(add image)* |
-| **AI Reply Assistant** | Context-aware reply generation from brief user hints with tone controls and approval workflow | `docs/screenshots/reply-assistant.png` *(add image)* |
-| **AI Cold Email Outreach** | Personalized campaign drafting, edit/regenerate controls, and approval-gated sending | `docs/screenshots/outreach.png` *(add image)* |
-| **Settings & OAuth Controls** | Incremental Gmail OAuth scopes (`gmail.readonly` + separate `gmail.send`) and Gemini diagnostics | `docs/screenshots/settings.png` *(add image)* |
+### 1. Login Page
+Secure user authentication and account access.
+
+![Login Page](docs/screenshots/Login%20page.png)
+
+### 2. Dashboard
+Centralized overview of email activity, analytics, and follow-ups.
+
+![Dashboard](docs/screenshots/Dashboard.png)
+
+### 3. Company Discovery
+Discover relevant companies for professional outreach and career opportunities.
+
+![Company Discovery](docs/screenshots/Company%20discovery.png)
+
+### 4. Smart Inbox
+Intelligent email categorization, prioritization, and inbox management.
+
+![Smart Inbox](docs/screenshots/Smart%20inbox.png)
+
+### 5. AI Reply Assistant
+AI-powered professional reply generation based on user instructions and email context.
+
+![AI Reply Assistant](docs/screenshots/AI%20reply%20assistant.png)
+
+### 6. Follow-ups
+Track professional conversations and manage pending email follow-ups.
+
+![Follow-ups](docs/screenshots/followups.png)
 
 ---
 
